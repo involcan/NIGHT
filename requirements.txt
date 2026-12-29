@@ -1,0 +1,17 @@
+# Required by the forward and inverse modules
+numpy
+scipy
+pandas
+h5py
+pyproj
+rasterio
+obspy
+disba
+pyekfmm
+
+# Plots
+matplotlib
+pyvista        # only plot_model.py
+
+# Optional speed-up (NIGHT_NO_NUMBA=1 disables it)
+numba
